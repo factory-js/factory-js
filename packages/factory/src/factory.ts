@@ -179,6 +179,7 @@ const noCreate = () => {
 const define = <
   P extends UnknownRecord,
   O = never,
+  // eslint-disable-next-line @typescript-eslint/no-generated-empty-object-type
   V extends UnknownRecord = Record<never, never>,
 >(
   { props, vars }: { props: InitProps<P>; vars: InitVars<V> },
