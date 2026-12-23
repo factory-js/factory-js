@@ -87,7 +87,7 @@ If you'd like to propose a new feature, please let us know via an issue before s
    git push -u origin your-branch-name
    ```
 
-1. Add a new changeset as needed, since we use [Changeset](https://github.com/changesets/changesets/blob/main/docs/adding-a-changeset.md) to generate release notes.
+1. Add a new changeset as needed, since we use [Changeset](https://changesets.dev/guide/writing-changesets) to generate release notes.
 
    ```sh
    pnpm exec changeset
