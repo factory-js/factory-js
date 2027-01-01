@@ -220,7 +220,7 @@ importers:
         version: 9.1.7
       lint-staged:
         specifier: ^17.0.0
-        version: 17.7.0
+        version: 17.7.1
       prettier:
         specifier: ^3.2.5
         version: 3.10.3
@@ -269,7 +269,7 @@ importers:
         version: 6.0.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+        version: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1))
 
   packages/factory:
     devDependencies:
@@ -278,16 +278,16 @@ importers:
         version: 4.1.12(vitest@4.1.12)
       lint-staged:
         specifier: ^17.0.0
-        version: 17.7.0
+        version: 17.7.1
       tsup:
         specifier: ^8.0.2
-        version: 8.5.1(jiti@2.7.0)(postcss@8.5.15)(supports-color@10.2.2)(tsx@4.23.16)(typescript@6.0.3)(yaml@2.9.1)
+        version: 8.5.1(jiti@2.7.0)(postcss@8.5.15)(supports-color@10.2.2)(tsx@4.23.18)(typescript@6.0.3)(yaml@2.9.1)
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: ^4.0.0
-        version: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+        version: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1))
 
   packages/prisma-factory:
     dependencies:
@@ -330,7 +330,7 @@ importers:
         version: 17.4.2
       lint-staged:
         specifier: ^17.0.0
-        version: 17.7.0
+        version: 17.7.1
       pg:
         specifier: ^8.16.3
         version: 8.23.1
@@ -339,16 +339,16 @@ importers:
         version: 7.10.1(@types/node@24.19.5)(@types/react@19.2.7)(better-sqlite3@12.2.0)(magicast@0.5.3)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(typescript@6.0.3)
       tsup:
         specifier: ^8.0.2
-        version: 8.5.1(jiti@2.7.0)(postcss@8.5.15)(supports-color@10.2.2)(tsx@4.23.16)(typescript@6.0.3)(yaml@2.9.1)
+        version: 8.5.1(jiti@2.7.0)(postcss@8.5.15)(supports-color@10.2.2)(tsx@4.23.18)(typescript@6.0.3)(yaml@2.9.1)
       tsx:
         specifier: ^4.7.1
-        version: 4.23.16
+        version: 4.23.18
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
       vitest:
         specifier: ^4.0.0
-        version: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+        version: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1))
 
 packages:
 
@@ -3451,8 +3451,8 @@ packages:
     engines: {node: ^16.14.0 || >=18.0.0}
     hasBin: true
 
-  lint-staged@17.7.0:
-    resolution: {integrity: sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw==}
+  lint-staged@17.7.1:
+    resolution: {integrity: sha512-JdwpDBcnWeHQY1XLVQVErxcpt5ty2s0u4gAEQ36n8GuJIa32R6w9FDg6uRJlPHt9jPigKHpM/TQkpWqkTvxj5Q==}
     engines: {node: '>=22.22.1'}
     hasBin: true
 
@@ -4315,8 +4315,8 @@ packages:
       typescript:
         optional: true
 
-  tsx@4.23.16:
-    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
+  tsx@4.23.18:
+    resolution: {integrity: sha512-nnoZb/d0N0Ix36f3lezKPIpiT2LGhUkEHuxApoHhHr4O6qujuljcjdTKmkqPFUAUABUn5pT0BArUZVPMKDK5Wg==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -6016,7 +6016,7 @@ snapshots:
       obug: 2.1.4
       std-env: 4.2.0
       tinyrainbow: 3.1.1
-      vitest: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+      vitest: 4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1))
 
   '@vitest/expect@4.1.12':
     dependencies:
@@ -6027,13 +6027,13 @@ snapshots:
       chai: 6.2.2
       tinyrainbow: 3.1.1
 
-  '@vitest/mocker@4.1.12(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
+      vite: 7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -7477,7 +7477,7 @@ snapshots:
       - enquirer
       - supports-color
 
-  lint-staged@17.7.0:
+  lint-staged@17.7.1:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
@@ -7802,13 +7802,13 @@ snapshots:
 
   possible-typed-array-names@1.1.0: {}
 
-  postcss-load-config@6.0.1(jiti@2.7.0)(postcss@8.5.15)(tsx@4.23.16)(yaml@2.9.1):
+  postcss-load-config@6.0.1(jiti@2.7.0)(postcss@8.5.15)(tsx@4.23.18)(yaml@2.9.1):
     dependencies:
       lilconfig: 3.1.3
     optionalDependencies:
       jiti: 2.7.0
       postcss: 8.5.15
-      tsx: 4.23.16
+      tsx: 4.23.18
       yaml: 2.9.1
 
   postcss@8.5.15:
@@ -8400,7 +8400,7 @@ snapshots:
       minimist: 1.2.8
       strip-bom: 3.0.0
 
-  tsup@8.5.1(jiti@2.7.0)(postcss@8.5.15)(supports-color@10.2.2)(tsx@4.23.16)(typescript@6.0.3)(yaml@2.9.1):
+  tsup@8.5.1(jiti@2.7.0)(postcss@8.5.15)(supports-color@10.2.2)(tsx@4.23.18)(typescript@6.0.3)(yaml@2.9.1):
     dependencies:
       bundle-require: 5.1.0(esbuild@0.27.0)
       cac: 6.7.14
@@ -8411,7 +8411,7 @@ snapshots:
       fix-dts-default-cjs-exports: 1.0.1
       joycon: 3.1.1
       picocolors: 1.1.1
-      postcss-load-config: 6.0.1(jiti@2.7.0)(postcss@8.5.15)(tsx@4.23.16)(yaml@2.9.1)
+      postcss-load-config: 6.0.1(jiti@2.7.0)(postcss@8.5.15)(tsx@4.23.18)(yaml@2.9.1)
       resolve-from: 5.0.0
       rollup: 4.53.3
       source-map: 0.7.6
@@ -8428,7 +8428,7 @@ snapshots:
       - tsx
       - yaml
 
-  tsx@4.23.16:
+  tsx@4.23.18:
     dependencies:
       esbuild: 0.28.0
     optionalDependencies:
@@ -8569,7 +8569,7 @@ snapshots:
 
   version-range@4.15.0: {}
 
-  vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1):
+  vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1):
     dependencies:
       esbuild: 0.27.7
       fdir: 6.5.0(picomatch@4.0.7)
@@ -8581,13 +8581,13 @@ snapshots:
       '@types/node': 24.19.5
       fsevents: 2.3.3
       jiti: 2.7.0
-      tsx: 4.23.16
+      tsx: 4.23.18
       yaml: 2.9.1
 
-  vitest@4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)):
+  vitest@4.1.12(@types/node@24.19.5)(@vitest/coverage-v8@4.1.12)(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(vite@7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -8604,7 +8604,7 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.1.1
-      vite: 7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
+      vite: 7.3.1(@types/node@24.19.5)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 24.19.5
